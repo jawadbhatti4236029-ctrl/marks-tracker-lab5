@@ -1,6 +1,6 @@
 # marks-tracker-lab5
 
-Live site: https://jawadbhatti4236029-ctrl.github.io/lab5-marks-tracker/
+Live site: https://jawadbhatti4236029-ctrl.github.io/marks-tracker-lab5/
 
 **Name:** Jawad Ahmed  
 **Roll number:** f25-adpcs-0014
