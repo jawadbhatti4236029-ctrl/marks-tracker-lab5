@@ -34,3 +34,7 @@ After running `playground.html`, compare each prediction with the browser output
 ## Sorting
 
 - One-sentence note after the sorting experiment: [Fill in after testing]
+
+## Validation
+
+- One-sentence note about why regex anchors matter: [Fill in after testing]

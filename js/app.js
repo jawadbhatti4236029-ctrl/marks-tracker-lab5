@@ -104,7 +104,57 @@ sortSelect.addEventListener("change", () => {
   render();
 });
 
-// TASK 5: Add record form handling goes here.
+// ===== TASK 5: form code goes below this line =====
+
+// ---------- The form ----------
+const form = document.querySelector("#record-form");
+const formMessage = document.querySelector("#form-message");
+const fields = ["course", "type", "obtained", "total", "date"];
+
+function showError(field, message) {
+  const input = form.elements[field];
+  document.querySelector("#" + field + "-error").textContent = message;
+  input.setAttribute("aria-invalid", message ? "true" : "false");
+}
+
+function nextId() {
+  return records.reduce((max, r) => Math.max(max, r.id), 0) + 1;
+}
+
+// Check each field when the user leaves it
+fields.forEach(field => {
+  form.elements[field].addEventListener("blur", () => {
+    showError(field, rules[field](form.elements[field].value));
+  });
+});
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const data = Object.fromEntries(new FormData(form));
+
+  const errors = validateRecord(data);
+  fields.forEach(field => showError(field, errors[field] ?? ""));
+
+  const firstBad = fields.find(field => errors[field]);
+  if (firstBad) {
+    formMessage.textContent = "";
+    form.elements[firstBad].focus();
+    return;
+  }
+
+  records.push({
+    id: nextId(),
+    course: data.course.trim().toUpperCase(),
+    type: data.type,
+    obtained: Number(data.obtained),
+    total: Number(data.total),
+    date: data.date,
+  });
+
+  form.reset();
+  formMessage.textContent = "Record added.";
+  render();
+});
 
 // TASK 6: Backup, restore, and record management handlers go here.
 
