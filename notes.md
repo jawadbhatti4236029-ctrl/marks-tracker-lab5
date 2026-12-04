@@ -44,3 +44,18 @@ After running `playground.html`, compare each prediction with the browser output
 1. [Fill in your answer after completing Step 6.6]
 2. [Fill in your answer after completing Step 6.6]
 3. [Fill in your answer after completing Step 6.6]
+
+## Bug log (Task 7)
+
+| Bug | Symptom | Cause | Fix |
+|---|---|---|---|
+| Bug 1 | [Fill in] | [Fill in] | [Fill in] |
+| Bug 2 | [Fill in] | [Fill in] | [Fill in] |
+| Bug 3 | [Fill in] | [Fill in] | [Fill in] |
+| Bug 4 | [Fill in] | [Fill in] | [Fill in] |
+| Bug 5 | [Fill in] | [Fill in] | [Fill in] |
+| Bug 6 | [Fill in] | [Fill in] | [Fill in] |
+| Bug 7 | [Fill in] | [Fill in] | [Fill in] |
+| Bug 8 | [Fill in] | [Fill in] | [Fill in] |
+| Bug 9 | [Fill in] | [Fill in] | [Fill in] |
+| Bug 10 | [Fill in] | [Fill in] | [Fill in] |
