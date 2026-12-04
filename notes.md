@@ -30,3 +30,7 @@ After running `playground.html`, compare each prediction with the browser output
    - Answer: [Fill in after testing]
 5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
    - Answer: [Fill in after testing]
+
+## Sorting
+
+- One-sentence note after the sorting experiment: [Fill in after testing]

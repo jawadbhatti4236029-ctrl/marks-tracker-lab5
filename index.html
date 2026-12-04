@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marks Tracker</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/calc.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Marks Tracker</h1>
+    <p>Record your assessments and see how you are doing.</p>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="stats-title">
+      <h2 id="stats-title">Summary</h2>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value" id="stat-count">0</span>
+          <span class="stat-label">Records</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-average">0%</span>
+          <span class="stat-label">Average</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-best">0%</span>
+          <span class="stat-label">Best result</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-passed">0</span>
+          <span class="stat-label">Passed (50%+)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 5: the "Add a record" form section goes here -->
+
+    <section class="panel" aria-labelledby="records-title">
+      <h2 id="records-title">Records</h2>
+      <div class="controls">
+        <div class="control">
+          <label for="filter-course">Course</label>
+          <select id="filter-course"><option value="all">All courses</option></select>
+        </div>
+        <div class="control">
+          <label for="sort-by">Sort by</label>
+          <select id="sort-by">
+            <option value="newest">Newest first</option>
+            <option value="highest">Highest percentage</option>
+            <option value="lowest">Lowest percentage</option>
+            <option value="course">Course A to Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">Assessment records</caption>
+          <thead>
+            <tr>
+              <th>Course</th><th>Type</th><th>Marks</th><th>Percent</th>
+              <th>Grade</th><th>Date</th><th><span class="sr-only">Actions</span></th>
+            </tr>
+          </thead>
+          <tbody id="records-body"></tbody>
+        </table>
+      </div>
+      <p id="empty-message" hidden>No records to show.</p>
+    </section>
+
+    <!-- TASK 6: the "Backup and restore" section goes here -->
+  </main>
+
+  <footer class="site-footer">
+    <p>CIT331 Lab 5 ·Jawad Ahmed · Roll No. f25-adpcs-0014</p>
+  </footer>
+</body>
+</html>
