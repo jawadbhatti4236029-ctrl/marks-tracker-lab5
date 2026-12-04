@@ -38,3 +38,9 @@ After running `playground.html`, compare each prediction with the browser output
 ## Validation
 
 - One-sentence note about why regex anchors matter: [Fill in after testing]
+
+## Storage and security
+
+1. [Fill in your answer after completing Step 6.6]
+2. [Fill in your answer after completing Step 6.6]
+3. [Fill in your answer after completing Step 6.6]

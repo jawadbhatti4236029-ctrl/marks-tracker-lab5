@@ -8,6 +8,7 @@
   <script src="js/data.js" defer></script>
   <script src="js/calc.js" defer></script>
   <script src="js/validate.js" defer></script>
+  <script src="js/storage.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
 <body>
@@ -113,7 +114,18 @@
       <p id="empty-message" hidden>No records to show.</p>
     </section>
 
-    <!-- TASK 6: the "Backup and restore" section goes here -->
+    <section class="panel" aria-labelledby="data-title">
+      <h2 id="data-title">Backup and restore</h2>
+      <div class="actions">
+        <button type="button" class="btn" id="export-json">Export JSON</button>
+        <button type="button" class="btn secondary" id="import-json">Import JSON</button>
+        <button type="button" class="btn secondary" id="reset-sample">Load sample data</button>
+        <button type="button" class="btn danger" id="clear-all">Clear all</button>
+      </div>
+      <label for="json-box">JSON data</label>
+      <textarea id="json-box" rows="8" spellcheck="false"></textarea>
+      <p id="data-message" role="status"></p>
+    </section>
   </main>
 
   <footer class="site-footer">
